@@ -1,0 +1,10 @@
+{"level":"info","message":"Сервер запущено на порту 3000","timestamp":"2026-06-10T21:34:27.441Z"}
+{"level":"error","message":"Виникла помилка: Ой! Це тестова критична помилка! - URL: /error-test","timestamp":"2026-06-10T21:34:59.226Z"}
+{"level":"info","message":"Сервер запущено на порту 3000","timestamp":"2026-06-10T22:10:20.664Z"}
+{"level":"info","message":"Сервер запущено на порту 3000","timestamp":"2026-06-10T22:10:46.549Z"}
+{"level":"info","message":"Сервер запущено на порту 3000","timestamp":"2026-06-14T17:11:38.201Z"}
+{"level":"info","message":"Користувач відвідав головну сторінку /","timestamp":"2026-06-14T17:11:41.410Z"}
+{"level":"info","message":"Користувач відвідав головну сторінку /","timestamp":"2026-06-14T17:13:33.129Z"}
+{"level":"info","message":"Сервер запущено на порту 3000","timestamp":"2026-06-14T17:15:32.398Z"}
+{"level":"info","message":"[Performance] GET /status - 4ms","timestamp":"2026-06-14T17:16:06.751Z"}
+{"level":"info","message":"Сервер запущено на порту 3000","timestamp":"2026-06-14T17:17:11.826Z"}
